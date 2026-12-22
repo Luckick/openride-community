@@ -1,0 +1,10 @@
+{
+  "name": "openride-community",
+  "version": "0.1.0",
+  "description": "Open source ride negotiation sandbox for local communities",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {"start":"node server.mjs","test":"node --test","check":"node --check server.mjs && node --check public/app.js"},
+  "license":"Apache-2.0"
+}
